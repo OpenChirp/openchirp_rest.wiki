@@ -1,13 +1,13 @@
 __TOC__
-## Resources
-### Location 
-### Gateway
-### Device
-### Service
-### User
+# Resources
+## Location 
+## Gateway
+## Device
+## Service
+## User
 
 
 
-## API
+# API
 
-## Examples
+# Examples
