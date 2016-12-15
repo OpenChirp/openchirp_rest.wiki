@@ -1,4 +1,4 @@
-__TOC__
+{toc}
 # Resources
 ## Location 
 ## Gateway
