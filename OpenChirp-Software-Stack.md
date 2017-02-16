@@ -8,13 +8,19 @@
 - [ ] Timeseries API
 
 ### MQTT Broker
+- [ ] Setup MQTT plugin
+- 
 
 ### Timeseries Database
+- [ ] Service that stores transducer data to TSDB.
+- [ ] REST API for reading last value of any device-transducer.
+- [ ] REST API 
 
 ### Authentication
 
 ### Access Control
-
+- [ ] Decide on whether to use Roles or groups.
+- [ ] Add logic 
 ### Database ( Metadata)
 
 - [ ] Setup automatic backups
