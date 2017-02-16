@@ -1,7 +1,6 @@
-### Solar System Exploration, 1950s – 1960s
+### Database ( Metadata)
 
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
+- [ ] Setup automatic backups
+- [ ] Restrict connection to localhost
+- [ ] DB health monitoring:
+1. Number of read/write requests, CPU usage, uptime etc.
