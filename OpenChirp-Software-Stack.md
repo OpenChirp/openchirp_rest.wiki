@@ -8,6 +8,7 @@
 - [ ] Timeseries API
 
 ### MQTT Broker
+
 - [ ] Setup MQTT plugin
 - 
 
@@ -21,6 +22,7 @@
 ### Access Control
 - [ ] Decide on whether to use Roles or groups.
 - [ ] Add logic 
+
 ### Database ( Metadata)
 
 - [ ] Setup automatic backups
