@@ -8,9 +8,8 @@
 - [ ] Timeseries API
 
 ### MQTT Broker
-
 - [ ] Setup MQTT plugin
-- 
+
 
 ### Timeseries Database
 - [ ] Service that stores transducer data to TSDB.
@@ -21,7 +20,7 @@
 
 ### Access Control
 - [ ] Decide on whether to use Roles or groups.
-- [ ] Add logic 
+
 
 ### Database ( Metadata)
 
