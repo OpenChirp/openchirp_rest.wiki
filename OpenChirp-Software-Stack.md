@@ -17,7 +17,7 @@
 - [ ] REST API that returns time series data 
 
 ### Authentication
-- [ ] Google OAuth for REST API.
+- [ ] Google accounts for website/app authentication.
 -- https://developers.google.com/identity/choose-auth
 - [ ] User/Password based auth for MQTT Broker.
 - [ ] REST API to do CRUD operations on mqtt user/password. 
