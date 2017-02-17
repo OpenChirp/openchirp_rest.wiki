@@ -14,12 +14,15 @@
 ### Timeseries Database
 - [ ] Service that stores transducer data to TSDB.
 - [ ] REST API for reading last value of any device-transducer.
-- [ ] REST API 
+- [ ] REST API that returns time series data 
 
 ### Authentication
+- [ ] Google OAuth for REST API.
+- [ ] User/Password based auth for MQTT Broker.
+- [ ] REST API to do CRUD operations on mqtt user/password. 
 
 ### Access Control
-- [ ] Decide on whether to use Roles or groups.
+- [ ] Role based access control
 
 
 ### Database ( Metadata)
