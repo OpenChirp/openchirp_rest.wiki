@@ -18,6 +18,7 @@
 
 ### Authentication
 - [ ] Google OAuth for REST API.
+-- https://developers.google.com/identity/choose-auth
 - [ ] User/Password based auth for MQTT Broker.
 - [ ] REST API to do CRUD operations on mqtt user/password. 
 
