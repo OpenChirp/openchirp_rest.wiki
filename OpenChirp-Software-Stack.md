@@ -29,7 +29,7 @@
 
 ### Database ( MongoDB)
 - [ ] Setup automatic backups
-- [ ] Restrict connection to localhost
+- [x] Restrict connection to localhost
 - [ ] DB health monitoring:  Number of read/write requests, CPU usage, uptime etc.
 
 ### Logging
