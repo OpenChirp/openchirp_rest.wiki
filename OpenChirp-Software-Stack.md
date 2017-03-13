@@ -38,27 +38,29 @@ CRUD is an acronym for Create, Read, Update, Delete
 - [ ] REST API for reading last value of any device-transducer.
 - [ ] REST API that returns time series data for visualization, dump csv.
 
-### Authentication
+## Authentication
 - [x] Google oauth2 integration for REST API
 - [ ] User/Password based auth for MQTT Broker.
 - [ ] REST API to do CRUD operations on mqtt user/password. 
 
-### Access Control
-- [ ] GLOBAL_READ and GLOBAL_WRITE 
-- [ ] Device Level access control
+## Access Control
+- [ ] Any user with google account has read access but nobody has write access unless they are granted GLOBAL_WRITE role by an admin. 
+- [ ] Device Level access control.
 - [ ] REST API for users with ADMIN role to manage privileges for others. 
 
-### MQTT Broker
+## MQTT Broker
 - [ ] Use RabbitMQ's MQTT plugin( Mosquitto is used currently) .
 
-### Database ( MongoDB)
+## Database ( MongoDB)
 - [ ] Setup automatic backups
 - [x] Restrict connection to localhost
 - [ ] DB health monitoring:  Number of read/write requests, CPU usage, uptime etc.
 
-### Logging
+## Logging
 - [ ] Log all HTTP requests with userId and timestamp
 - [ ] Setup alerts for exceptions
 - [ ] Log file rotation and archiving
 
-### IFTTT Framework
+## Visualization Software
+## IFTTT Framework
+
