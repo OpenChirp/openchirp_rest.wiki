@@ -4,7 +4,7 @@ CRUD is an acronym for Create, Read, Update, Delete
 - [x] CRUD on location resource. 
 - [x] Get devices at a location
 - [x] Get gateways at a location.
-- [x] Validation to not allow deletion of non-empty locations.
+- [x] Check to not allow deletion of non-empty locations.
 - [ ] Validation to create/update request for name, buildings should have geoLoc.
 
 #### Device
