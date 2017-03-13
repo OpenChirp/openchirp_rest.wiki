@@ -1,4 +1,5 @@
 ### REST API
+CRUD is an acronym for Create, Read, Update, Delete
 #### Location
 - [x] CRUD on location resource. 
 - [x] Get devices at a location
