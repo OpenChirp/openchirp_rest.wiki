@@ -3,7 +3,8 @@
 - [x] CRUD on location resource. 
 - [x] Get devices at a location
 - [x] Get gateways at a location.
-- [ ] Add validation to create/update request for name, buildings should have geoLoc.
+- [x] Validation to not allow deletion of non-empty locations.
+- [ ] Validation to create/update request for name, buildings should have geoLoc.
 
 #### Device
 - [x] CRUD on device.
