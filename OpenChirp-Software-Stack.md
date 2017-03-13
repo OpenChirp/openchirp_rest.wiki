@@ -6,11 +6,20 @@
 - [ ] Add validation to create/update request for name, buildings should have geoLoc.
 
 #### Device
+- [x] CRUD on device.
+- [x] Add/Update/Delete transducers to device.
+- [x] Publish to a transducer.
+
 #### Device Template
+- [ ] Create/Delete a device template.
+- [ ] Create a new device using the template.
+
 #### Gateway
+- [x] CRUD on gateway resource.
+- [x] Get all devices linked to a gateway.
 
 #### Service
-- [x] CRUD operation on service.
+- [x] CRUD on service.
 - [x] Add a device to a service. ( This includes publishing to the service's topic so it is notified immediately).
 - [x] Remove a device from a service.
 - [x] Get all devices linked to a service. (The output of this call includes the service specific config.)
