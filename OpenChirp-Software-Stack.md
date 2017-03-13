@@ -3,20 +3,24 @@
 - [x] CRUD on location resource. 
 - [x] Get devices at a location
 - [x] Get gateways at a location.
-- [x] Add validation to create/update request for name, buildings should have geoLoc.
+- [ ] Add validation to create/update request for name, buildings should have geoLoc.
 
 #### Device
-#### Gateway
 #### Device Template
+#### Gateway
+
 #### Service
+- [x] CRUD operation on service.
+- [x] Add a device to a service. ( This includes publishing to the service's topic so it is notified immediately).
+- [x] Remove a device from a service.
+- [x] Get all devices linked to a service. (The output of this call includes the service specific config.)
+
 #### User
 - [x] Save new user in database.
 - [x] Save owner for each resource created.
 - [x] API to get a user's devices, services, locations with a search by name option.
+- [ ] Save user's session info in Redis.
 
-
-### MQTT Broker
-- [ ] Setup MQTT plugin
 
 ### Timeseries Database
 - [ ] Service that stores transducer data to TSDB.
@@ -32,6 +36,9 @@
 - [ ] GLOBAL_READ and GLOBAL_WRITE 
 - [ ] Device Level access control
 - [ ] REST API for users with ADMIN role to manage privileges for others. 
+
+### MQTT Broker
+- [ ] Use RabbitMQ's MQTT plugin( Mosquitto is used currently) .
 
 ### Database ( MongoDB)
 - [ ] Setup automatic backups
