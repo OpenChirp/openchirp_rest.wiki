@@ -6,7 +6,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Get devices at a location
 - [x] Get gateways at a location.
 - [x] Check to not allow deletion of non-empty locations.
-- [ ] Validation to create/update request for name, buildings should have geoLoc.
+- [ ] Validation in create/update request ( For example, creating a location with name "root" should not be allowed)
 
 ### Device
 - [x] CRUD on device.
