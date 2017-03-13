@@ -1,33 +1,34 @@
-### REST API
-CRUD is an acronym for Create, Read, Update, Delete
-#### Location
-- [x] CRUD on location resource. 
+## REST API
+Tracking page for OpenChirp Software Stack development. The acronym CRUD is used in the following sections and it stands for Create, Read, Update, Delete.
+
+### Location
+- [x] CRUD on location.
 - [x] Get devices at a location
 - [x] Get gateways at a location.
 - [x] Check to not allow deletion of non-empty locations.
 - [ ] Validation to create/update request for name, buildings should have geoLoc.
 
-#### Device
+### Device
 - [x] CRUD on device.
 - [x] Add/Update/Delete transducers to device.
 - [x] Publish to a transducer.
 
-#### Device Template
-- [ ] Create/Delete a device template.
+### Device Template
+- [ ] CRUD on device template.
 - [ ] Create a new device using the template.
 
-#### Gateway
-- [x] CRUD on gateway resource.
+### Gateway
+- [x] CRUD on gateway.
 - [x] Get all devices linked to a gateway.
 
-#### Service
+### Service
 - [x] CRUD on service.
 - [x] Add a device to a service. ( This includes publishing to the service's topic so it is notified immediately).
 - [x] Remove a device from a service.
 - [x] Get all devices linked to a service. (The output of this call includes the service specific config.)
 
-#### User
-- [x] Save new user in database.
+### User
+- [x] Create a user in database for every signup using a google account.
 - [x] Save owner for each resource created.
 - [x] API to get a user's devices, services, locations with a search by name option.
 - [ ] Save user's session info in Redis.
