@@ -66,6 +66,6 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] Setup alerts for exceptions
 - [ ] Log file rotation and archiving
 
-## Visualization Software
+## Visualization
 ## IFTTT Framework
 
