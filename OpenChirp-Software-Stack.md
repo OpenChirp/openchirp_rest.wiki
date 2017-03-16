@@ -30,6 +30,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Add a device to a service. ( This includes publishing to the service's topic so it is notified immediately).
 - [x] Remove a device from a service.
 - [x] Get all devices linked to a service. (The output of this call includes the service specific config.)
+- [ ] Notify service of changes to its properties or trigger a restart.
 
 ### User
 - [x] Create a user in database for every signup using a google account.
