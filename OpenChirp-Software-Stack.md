@@ -18,8 +18,8 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] Create a new device using a template.
 
 ### Commands
-- [ ] CRUD on commands.
-- [ ] Execute a command.
+- [x] CRUD on commands.
+- [x] Execute a command.
 
 ### Gateway
 - [x] CRUD on gateway.
