@@ -57,14 +57,18 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] Use RabbitMQ's MQTT plugin( Mosquitto is used currently) .
 
 ## Database ( MongoDB)
-- [ ] Setup automatic backups
-- [x] Restrict connection to localhost
+- [ ] Setup automatic backups.
+- [x] Restrict connection to localhost.
 - [ ] DB health monitoring:  Number of read/write requests, CPU usage, uptime etc.
 
 ## Logging
-- [ ] Log all HTTP requests with userId and timestamp
-- [ ] Setup alerts for exceptions
-- [ ] Log file rotation and archiving
+- [ ] Log all HTTP requests with userId and timestamp.
+- [ ] Setup alerts for exceptions.
+- [ ] Log file rotation and archiving.
+
+## Dashboard
+- [ ] Shortcuts.
+- [ ] Recently added devices.
 
 ## Visualization
 ## IFTTT Framework
