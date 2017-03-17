@@ -59,7 +59,9 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 ## Database ( MongoDB)
 - [ ] Setup automatic backups.
 - [x] Restrict connection to localhost.
-- [ ] DB health monitoring:  Number of read/write requests, CPU usage, uptime etc.
+
+## Monitoring
+- [ ] Setup monitoring of all required components (node , mongodb, influxdb, redis, rabbitmq, services).
 
 ## Logging
 - [ ] Log all HTTP requests with userId and timestamp.
