@@ -14,7 +14,8 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Publish to a transducer.
 
 ### Device Template
-- [x] Create/List/Read/Delete a device template.
+- [x] Create a device template from an existing device.
+- [x] List/Read/Delete a device template.
 - [ ] Create a new device using a template.
 
 ### Commands
