@@ -45,9 +45,10 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] REST API that returns time series data for visualization, dump csv.
 
 ## Authentication
-- [x] Google oauth2 integration for REST API
-- [ ] User/Password based auth for MQTT Broker.
-- [ ] REST API to do CRUD operations on mqtt user/password. 
+- [x] Enabled google-signin for end-user.
+- [ ] API Key or public-private key auth for services/gateways( Users that will use REST API programatically.)
+- [ ] User/Password based auth  or possibly use the same public/private key for MQTT Broker.
+- [ ] REST API to manage credentials(for REST and MQTT) for gateways/services.
 
 ## Access Control
 - [ ] Any user with google account has read access but nobody has write access unless they are granted GLOBAL_WRITE role by an admin. 
