@@ -47,7 +47,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 ## Authentication
 - [x] Enabled google-signin for end-user.
 - [ ] API Key or public-private key auth for services/gateways( Users that will use REST API programatically.)
-- [ ] User/Password based auth  or possibly use the same public/private key for MQTT Broker.
+- [ ] User/Password based auth  or possibly use the same public/private key from above for MQTT Broker.
 - [ ] REST API to manage credentials(for REST and MQTT) for gateways/services.
 
 ## Access Control
