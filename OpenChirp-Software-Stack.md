@@ -74,6 +74,9 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] Shortcuts.
 - [ ] Recently added devices.
 
+## Test Suite
+- [ ] Write unit tests
+
 ## Visualization
 ## IFTTT Framework
 
