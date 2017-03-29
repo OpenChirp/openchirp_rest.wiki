@@ -36,7 +36,6 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Create a user in database for every signup using a google account.
 - [x] Save owner for each resource created.
 - [x] API to get a user's devices, services, locations with a search by name option.
-- [ ] Save user's session info in Redis.
 
 
 ### Timeseries Database
