@@ -6,7 +6,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Get devices at a location
 - [x] Get gateways at a location.
 - [x] Check to not allow deletion of non-empty locations.
-- [ ] Validation in create/update request ( For example, creating a location with name "root" should not be allowed)
+- [x] Validation in create/update request ( For example, creating a location with name "root" should not be allowed)
 
 ### Device
 - [x] CRUD on device.
@@ -39,8 +39,8 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 
 
 ### Timeseries Database
-- [ ] Service that stores transducer data to TSDB.
-- [ ] REST API for reading last value of any device-transducer.
+- [x] Service that stores transducer data to TSDB.
+- [x] REST API for reading last value of any device-transducer.
 - [ ] REST API that returns time series data for visualization, dump csv.
 
 ## Authentication
