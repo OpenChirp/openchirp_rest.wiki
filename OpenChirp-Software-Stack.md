@@ -54,8 +54,19 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] Device Level access control.
 - [ ] REST API for users with ADMIN role to manage privileges for others. 
 
-## MQTT Broker
-- [ ] Use RabbitMQ's MQTT plugin( Mosquitto is used currently) .
+## Dashboard
+- [x] Shortcuts.
+- [ ] Favorites
+- [ ] Recently added devices.
+
+## Visualization
+- [x] Script to generate graph for any device-transducer.
+- [ ] Embed graphs on website.
+
+## Test Suite
+- [ ] Write unit tests
+
+## IFTTT Framework
 
 ## Database ( MongoDB)
 - [ ] Setup automatic backups.
@@ -69,13 +80,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [ ] Setup alerts for exceptions.
 - [ ] Log file rotation and archiving.
 
-## Dashboard
-- [ ] Shortcuts.
-- [ ] Recently added devices.
 
-## Test Suite
-- [ ] Write unit tests
 
-## Visualization
-## IFTTT Framework
+
 
