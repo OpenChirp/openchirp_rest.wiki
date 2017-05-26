@@ -61,7 +61,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 
 ## Visualization
 - [x] Script to generate graph for any device-transducer.
-- [ ] Embed graphs on website.
+- [x] Embed graphs on website.
 
 ## Test Suite
 - [ ] Write unit tests
