@@ -30,7 +30,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] CRUD on service.
 - [x] Add/Update/Remove a device on a service. ( This includes publishing to the service's topic so it is notified immediately).
 - [x] Get all devices linked to a service. (The output of this call includes the service specific config.)
-- [ ] Notify service of changes to its properties.
+- [x] Notify service of changes to its properties.
 
 ### User
 - [x] Create a user in database for every signup using a google account.
@@ -41,7 +41,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 ### Timeseries Database
 - [x] Service that stores transducer data to TSDB.
 - [x] REST API for reading last value of any device-transducer.
-- [ ] REST API that returns time series data for visualization, dump csv.
+- [x] REST API that returns time series data for visualization, dump csv.
 
 ## Authentication
 - [x] Allow Google-signin for end-user.
