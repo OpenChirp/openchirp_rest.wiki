@@ -1,4 +1,6 @@
+Open Chirp REST 
+
+ [ API Documentation](https://openchirp.github.io/api_doc/)
 
 
-Open Chirp REST API [Documentation](https://openchirp.github.io/api_doc/)
 
