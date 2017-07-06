@@ -37,6 +37,11 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Save owner for each resource created.
 - [x] API to get a user's devices, services, locations with a search by name option.
 
+### Group
+- [x] Create/Delete group.
+- [x] Add users to group with configurable write access. User with write access to group can add other users to group. 
+- [x] Remove users from group.
+
 
 ### Timeseries Database
 - [x] Service that stores transducer data to TSDB.
@@ -45,9 +50,8 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 
 ## Authentication
 - [x] Allow Google-signin for end-user.
-- [ ] API Key or public-private key auth for services/gateways( Users that will use REST API programatically.)
-- [ ] User/Password based auth  or possibly use the same public/private key from above for MQTT Broker.
-- [ ] REST API to manage credentials(for REST and MQTT) for gateways/services.
+- [x] Basic auth for services/devices for REST and MQTT( Users that will use REST API programatically.)
+- [x] REST API to manage credentials(for REST and MQTT) for devices/services/users.
 
 ## Access Control
 - [ ] Any user with google account has read access but nobody has write access unless they are granted GLOBAL_WRITE role by an admin. 
