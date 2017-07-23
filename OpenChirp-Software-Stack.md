@@ -21,6 +21,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 ### Commands
 - [x] Create/List/Delete commands.
 - [x] Execute a command.
+- [x] Public link for commands.
 
 ### Gateway
 - [x] CRUD on gateway.
@@ -42,7 +43,6 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Add users to group with configurable write access. User with write access to group can add other users to group. 
 - [x] Remove users from group.
 
-
 ### Timeseries Database
 - [x] Service that stores transducer data to TSDB.
 - [x] REST API for reading last value of any device-transducer.
@@ -54,9 +54,11 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] REST API to manage credentials(for REST and MQTT) for devices/services/users.
 
 ## Access Control
-- [ ] Any user with google account has read access but nobody has write access unless they are granted GLOBAL_WRITE role by an admin. 
+- [x] Any user with google account has read access but nobody has write access unless they are added to developer group.
+- [x] REST API for users with ADMIN role to add/remove users from groups.
 - [ ] Device Level access control.
-- [ ] REST API for users with ADMIN role to manage privileges for others. 
+- [ ] Service level access control.
+
 
 ## Dashboard
 - [x] Shortcuts.
