@@ -79,7 +79,7 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Restrict connection to localhost.
 
 ## Monitoring
-- [ ] Setup monitoring of all required components (node , mongodb, influxdb, redis, rabbitmq, services).
+- [ ] Setup monitoring of all required components (node , mongodb, influxdb, redis, grafana, mosquitto).
 
 ## Logging
 - [x] Log all HTTP requests with userId and timestamp.
