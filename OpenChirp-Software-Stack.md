@@ -57,8 +57,6 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 - [x] Any user with google account has read access but nobody has write access unless they are added to developer group.
 - [x] REST API for users with ADMIN role to add/remove users from groups.
 - [ ] Device Level access control.
-- [ ] Service level access control.
-
 
 ## Dashboard
 - [x] Shortcuts.
@@ -68,11 +66,6 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 ## Visualization
 - [x] Script to generate graph for any device-transducer.
 - [x] Embed graphs on website.
-
-## Test Suite
-- [ ] Write unit tests
-
-## IFTTT Framework
 
 ## Database ( MongoDB)
 - [ ] Setup automatic backups.
