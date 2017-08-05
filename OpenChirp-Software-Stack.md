@@ -56,8 +56,8 @@ Tracking page for OpenChirp Software Stack development. The acronym CRUD is used
 ## Access Control
 - [x] Any user with google account has read access but nobody has write access unless they are added to developer group.
 - [x] REST API for users with ADMIN role to add/remove users from groups.
-- [ ] Device Level access control.
-- [ ] Device Service link access control.
+- [x] Device Level access control.
+- [x] Device Service link access control.
 
 ## Dashboard
 - [x] Shortcuts.
